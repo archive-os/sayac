@@ -8,3 +8,6 @@ GitHub iki dosyanın indirme sayısını tutar. `say.py` günde bir kez farkı h
 ## Son 30 gün
 
 <!-- tablo -->
+| Gün | Aktif | İndirme |
+|---|---|---|
+| 2026-12-30 | – | – |
