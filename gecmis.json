@@ -8,5 +8,15 @@
   "bekleyen": {},
   "aktif": null,
   "indirme": null
+ },
+ {
+  "gun": "2026-12-31",
+  "toplam": {
+   "aktif": 6,
+   "indirme": 6
+  },
+  "bekleyen": {},
+  "aktif": 3,
+  "indirme": 4
  }
 ]
