@@ -18,5 +18,15 @@
   "bekleyen": {},
   "aktif": 3,
   "indirme": 4
+ },
+ {
+  "gun": "2027-01-01",
+  "toplam": {
+   "aktif": 7,
+   "indirme": 8
+  },
+  "bekleyen": {},
+  "aktif": 1,
+  "indirme": 2
  }
 ]
